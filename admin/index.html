@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Admin | Novel Nest</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Tahoma,sans-serif;background:#f7efe6;color:#2a140d;padding:16px;max-width:720px;margin-inline:auto}
+h1{font-size:22px;margin:6px 0 4px}p.s{margin:0 0 14px;color:#6b4a3a;font-size:14px}
+.card{background:#fff;border:1px solid #e3d3c1;border-radius:14px;padding:14px;margin-bottom:14px}
+label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:10px;border:1px solid #cdb9a3;border-radius:10px;background:#fffdf9;color:inherit}
+textarea{min-height:140px}button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 16px;background:#2a140d;color:#fff;cursor:pointer}
+button.g{background:#d9a441;color:#2a140d}button.l{background:#eadccc;color:#2a140d}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.ch{border:1px dashed #cdb9a3;border-radius:12px;padding:10px;margin-top:10px}#msg{font-weight:700;margin-top:10px;white-space:pre-wrap}.ok{color:#177a46}.er{color:#b3261e}
+img#pv{max-width:140px;border-radius:8px;margin-top:8px;display:none}small{color:#6b4a3a}
+</style></head><body>
+<h1>لوحة الإدارة · Novel Nest</h1><p class="s">أضيفي رواية جديدة أو فصولًا. تظهر في الموقع والتطبيق بعد النشر (نفس اليوم).</p>
+
+<div class="card" id="tk"><label>مفتاح GitHub (يُحفظ في هذا الهاتف فقط)</label>
+<input id="tok" type="password" placeholder="github_pat_..." autocomplete="off">
+<div class="row"><button class="l" id="svtok">حفظ المفتاح</button><button class="l" id="rmtok">مسح المفتاح</button></div><small id="tks"></small></div>
+
+<div class="card">
+<label>نوع الإضافة</label><select id="mode"><option value="new">رواية جديدة</option><option value="add">إضافة فصول لرواية موجودة</option></select>
+<label>اللغة</label><select id="lang"><option value="ar">عربي</option><option value="en">English</option></select>
+<div id="newf">
+<label>عنوان الرواية</label><input id="title">
+<label>النوع</label><select id="genre"></select>
+<label>نبذة</label><textarea id="blurb" style="min-height:90px"></textarea>
+<label>الغلاف (صورة طولية، بدون كتابة عليها)</label><input type="file" id="cover" accept="image/*"><img id="pv" alt="">
+<label>الحالة</label><select id="status"><option>Ongoing</option><option>Completed</option></select>
+</div>
+<div id="addf" style="display:none"><label>رابط الرواية (الجزء الأخير من العنوان، مثال: the-watch-that-stopped-in-1925)</label><input id="sid" dir="ltr"></div>
+<div id="chs"></div>
+<div class="row"><button class="l" id="addch">+ فصل</button></div>
+<small>افصلي الفقرات بسطر فارغ. اسم المؤلف يُكتب تلقائيًا: إدوارد.</small>
+<div class="row"><button class="g" id="send">إرسال للنشر</button></div><div id="msg"></div>
+</div>
+<script>
+var REPO='gdsvcb123-spec/gdsvcb123-spec.github.io',BR='inbox',$=function(i){return document.getElementById(i)};
+['Romance','Sweet Love','Mystery','Thriller','Fantasy','Royal Fantasy','Sci-Fi','Historical','Royal Romance','Billionaire','Werewolf','Mafia','Second Chance','Fake Marriage','Adventure','Rebirth','Secret Heir','Campus','Family','Family Drama','Palace Intrigue','Horror','Drama'].forEach(function(g){var o=document.createElement('option');o.textContent=g;$('genre').appendChild(o)});
+function tks(){var t=localStorage.getItem('nn-admin-tok');$('tks').textContent=t?'المفتاح محفوظ.':'لم يُحفظ مفتاح بعد.';$('tok').value=''}
+$('svtok').onclick=function(){var v=$('tok').value.trim();if(v){localStorage.setItem('nn-admin-tok',v);tks()}};
+$('rmtok').onclick=function(){localStorage.removeItem('nn-admin-tok');tks()};tks();
+var n=0;function addch(){n++;var d=document.createElement('div');d.className='ch';d.innerHTML='<label>عنوان الفصل</label><input class="ct"><label>نص الفصل</label><textarea class="cx"></textarea>';$('chs').appendChild(d)}
+addch();$('addch').onclick=addch;
+$('mode').onchange=function(){var a=this.value==='add';$('newf').style.display=a?'none':'';$('addf').style.display=a?'':'none'};
+var coverData=null;
+$('cover').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var W=600,H=900,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d'),s=Math.max(W/im.width,H/im.height),w=im.width*s,h=im.height*s;x.drawImage(im,(W-w)/2,(H-h)/2,w,h);coverData=c.toDataURL('image/jpeg',.85);$('pv').src=coverData;$('pv').style.display='block'};im.src=r.result};r.readAsDataURL(f)};
+function b64(s){return btoa(unescape(encodeURIComponent(s)))}
+async function put(path,content64,tok){var api='https://api.github.com/repos/'+REPO+'/contents/'+path;var r=await fetch(api,{method:'PUT',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({message:'inbox: '+path,content:content64,branch:BR})});if(!r.ok){var t=await r.text();throw new Error(r.status+' '+t.slice(0,160))}}
+$('send').onclick=async function(){var m=$('msg');m.className='';m.textContent='';var tok=localStorage.getItem('nn-admin-tok');if(!tok){m.className='er';m.textContent='احفظي المفتاح أولًا.';return}
+var chs=[].map.call(document.querySelectorAll('.ch'),function(d){return{title:d.querySelector('.ct').value.trim(),text:d.querySelector('.cx').value.split(/\n\s*\n/).map(function(p){return p.replace(/\s+/g,' ').trim()}).filter(Boolean)}}).filter(function(c){return c.title&&c.text.length});
+var mode=$('mode').value,e={mode:mode,lang:$('lang').value,chapters:chs,at:new Date().toISOString()};
+if(mode==='new'){e.title=$('title').value.trim();e.genre=$('genre').value;e.blurb=$('blurb').value.trim();e.status=$('status').value;if(!e.title||!e.blurb||!chs.length){m.className='er';m.textContent='العنوان والنبذة وفصل واحد على الأقل مطلوبة.';return}if(!coverData){m.className='er';m.textContent='اختاري صورة الغلاف.';return}}
+else{e.id=$('sid').value.trim();if(!e.id||!chs.length){m.className='er';m.textContent='اكتبي رابط الرواية وفصلًا واحدًا على الأقل.';return}}
+var id=new Date().toISOString().replace(/[-:.TZ]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,6);
+this.disabled=true;m.textContent='جارٍ الإرسال...';
+try{await put('inbox/'+id+'/entry.json',b64(JSON.stringify(e,null,1)),tok);if(mode==='new')await put('inbox/'+id+'/cover.jpg',coverData.split(',')[1],tok);
+m.className='ok';m.textContent='تم الإرسال. رقم الطلب: '+id+'\nسيُنشر في الموقع والتطبيق قريبًا.';
+document.querySelectorAll('.ch').forEach(function(d){d.remove()});addch();$('title').value='';$('blurb').value='';$('cover').value='';$('pv').style.display='none';coverData=null}
+catch(x){m.className='er';m.textContent='فشل الإرسال: '+x.message}this.disabled=false};
+</script></body></html>

@@ -1,0 +1,36 @@
+/* all seasonal parts are hidden unless JS marks the page .xmas (Dec 1-25, 2026) */
+.xband,.xtree-h,.xsnow{display:none}
+html.xmas .xband{display:flex}
+html.xmas .xtree-h{display:block}
+html.xmas .xsnow{display:block}
+.xsnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+.xband{align-items:center;justify-content:center;gap:14px;padding:9px 14px;background:linear-gradient(90deg,#2e1710,#4a2a1c 50%,#2e1710);color:#f7efe6;font-size:14px;text-align:center;border-bottom:2px solid var(--gold)}
+.xband a{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.xband .xtree{width:22px;height:30px;flex:none}
+.xtree .xl{animation:xtw 2.4s ease-in-out infinite}
+.xtree .xl:nth-child(2n){animation-delay:.8s}
+.xtree .xl:nth-child(3n){animation-delay:1.5s}
+@keyframes xtw{0%,100%{opacity:1}50%{opacity:.35}}
+.xtree-h{position:absolute;bottom:10px;inset-inline-start:2%;width:clamp(70px,9vw,130px);opacity:.92;z-index:2;pointer-events:none}
+.xtree-h .xtree{width:100%;height:auto;filter:drop-shadow(0 8px 10px rgba(46,23,16,.3))}
+.rhero{position:relative}
+.xm-btn{display:flex;position:fixed;inset-inline-end:14px;bottom:14px;z-index:60;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid rgba(217,164,65,.7);background:rgba(46,23,16,.85);cursor:pointer;box-shadow:0 6px 16px rgba(46,23,16,.3)}
+.xm-btn[hidden]{display:none!important}
+.xm-btn svg{width:22px;height:22px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.xm-btn .x-off{display:none}
+.xm-btn.on .x-on{display:none}
+.xm-btn.on .x-off{display:block}
+.xm-ov{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;pointer-events:none;transition:opacity .4s}
+.xm-ov[hidden]{display:none}
+.xm-ov.out{opacity:0}
+.xm-card{position:relative;pointer-events:auto}
+.xm-go{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 28px;border-radius:99px;border:1px solid rgba(255,255,255,.55);background:rgba(46,23,16,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:600 18px var(--sans);cursor:pointer;box-shadow:0 12px 34px rgba(46,23,16,.35)}
+.xm-go svg{width:24px;height:24px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.xm-x{position:absolute;top:-14px;inset-inline-end:-10px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#2e1710;font-size:20px;line-height:28px;cursor:pointer;padding:0}
+@media(prefers-reduced-motion:reduce){.xtree .xl{animation:none}.xsnow{display:none!important}}
+@media(max-width:600px){.xband{font-size:13px;padding:8px 10px;gap:8px}.xtree-h{width:64px;bottom:6px}}
+.mfx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+.xm-btn.lbl{width:auto;border-radius:99px;padding:0 16px 0 12px;gap:8px;color:#f7efe6;font:600 13px var(--sans)}
+.xm-btn:not(.lbl) .mm-l{display:none}
+@media(prefers-reduced-motion:reduce){.mfx{display:none!important}}
+body[data-mood]{padding-bottom:84px}
