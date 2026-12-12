@@ -1,0 +1,481 @@
+{
+ "generated_at": "2026-12-12T07:06:28+02:00",
+ "timezone": "Africa/Cairo",
+ "days": [
+  {
+   "date": "2026-11-13",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-14",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-15",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-16",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-17",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-18",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-19",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-20",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-21",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-22",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-23",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-24",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-25",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-26",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-27",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-28",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-29",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-11-30",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-01",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-02",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-03",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-04",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-05",
+   "gc": 17,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-06",
+   "gc": 4,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-07",
+   "gc": 41,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-08",
+   "gc": 56,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-09",
+   "gc": 38,
+   "pv": 239,
+   "uv": 79,
+   "dl": 17,
+   "su": 0,
+   "si": 0,
+   "so": 11,
+   "cr": 25,
+   "sh": 1
+  },
+  {
+   "date": "2026-12-10",
+   "gc": 59,
+   "pv": 97,
+   "uv": 88,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-11",
+   "gc": 27,
+   "pv": 61,
+   "uv": 36,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-12",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  }
+ ],
+ "today": {
+  "date": "2026-12-12",
+  "gc": 0,
+  "pv": 0,
+  "uv": 0,
+  "dl": 0,
+  "su": 0,
+  "si": 0,
+  "so": 0,
+  "cr": 0,
+  "sh": 0
+ },
+ "last_7_days": {
+  "gc": 225,
+  "pv": 397,
+  "uv": 203,
+  "dl": 17,
+  "su": 0,
+  "si": 0,
+  "so": 11,
+  "cr": 25,
+  "sh": 1
+ },
+ "last_30_days": {
+  "gc": 242,
+  "pv": 397,
+  "uv": 203,
+  "dl": 17,
+  "su": 0,
+  "si": 0,
+  "so": 11,
+  "cr": 25,
+  "sh": 1
+ },
+ "goatcounter_top_pages_7d": [
+  {
+   "path": "/",
+   "title": "Novel Nest: Read Free English Web Novels Online",
+   "count": 13
+  },
+  {
+   "path": "/book/the-bakery-at-snowfall-lane",
+   "title": "The Bakery at Snowfall Lane by Hollis Reed: Read Free Online | Novel Nest",
+   "count": 9
+  },
+  {
+   "path": "/ar",
+   "title": "عش الروايات: روايات عربية وإنجليزية مجانية على الإنترنت",
+   "count": 9
+  },
+  {
+   "path": "/book/the-lights-on-cedar-hill",
+   "title": "The Lights on Cedar Hill by Edward: Read Free Online | Novel Nest",
+   "count": 8
+  },
+  {
+   "path": "/ar/book/the-house-on-the-alexandria-corniche",
+   "title": "بيت على كورنيش الإسكندرية — إدوارد: اقرأ مجاناً | عش الروايات",
+   "count": 8
+  },
+  {
+   "path": "/book/the-dukes-unwanted-bride",
+   "title": "The Duke's Unwanted Bride by Edward: Read Free Online | Novel Nest",
+   "count": 5
+  },
+  {
+   "path": "/ar/book/the-brides-carpet/?campaign=brides-carpet",
+   "title": "سجادة العروس — إدوارد: اقرأ مجاناً | عش الروايات",
+   "count": 4
+  },
+  {
+   "path": "/book/a-house-for-christmas/?campaign=house-for-christmas%3Fref%3Dyoutube&campaign=house-for-christmas",
+   "title": "A House for Christmas by Edward: Read Free Online | Novel Nest",
+   "count": 4
+  },
+  {
+   "path": "/ar/book/the-watch-that-stopped-in-1925",
+   "title": "الساعة التي توقفت عام 1925 — إدوارد: اقرأ مجاناً | عش الروايات",
+   "count": 4
+  }
+ ],
+ "goatcounter_top_referrers_7d": [
+  {
+   "ref": "",
+   "count": 58
+  },
+  {
+   "ref": "YouTube",
+   "count": 58
+  },
+  {
+   "ref": "youtubecomment",
+   "count": 16
+  },
+  {
+   "ref": "www.facebook.com",
+   "count": 6
+  },
+  {
+   "ref": "Facebook",
+   "count": 5
+  },
+  {
+   "ref": "www.bing.com",
+   "count": 5
+  },
+  {
+   "ref": "www.facebook.com",
+   "count": 3
+  },
+  {
+   "ref": "yt",
+   "count": 3
+  }
+ ]
+}
