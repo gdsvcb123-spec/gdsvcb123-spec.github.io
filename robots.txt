@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gdsvcb123-spec.github.io/sitemap.xml
