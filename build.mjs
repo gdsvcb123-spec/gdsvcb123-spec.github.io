@@ -188,6 +188,56 @@ const urls = ['/', '/books/', '/all-stories/', '/download/', '/about/', '/privac
 const today = new Date().toISOString().slice(0, 10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...new Set(urls)].map((u) => `<url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 
+// ---------- home pages: featured + newest list generated from data ----------
+const LATEST = (() => { try { return JSON.parse(fs.readFileSync('data/latest.json', 'utf8')); } catch { return { en: [], ar: [] }; } })();
+
+function fillHome(file, lang, pool, key) {
+  const f = path.join(OUT, file);
+  let h = fs.readFileSync(f, 'utf8');
+  const prefix = lang === 'ar' ? '/ar' : '';
+  const byId = new Map(pool.map((s) => [s.id, s]));
+  const existing = [...h.matchAll(/<a class="rs[^"]*" href="[^"]*\/book\/([a-z0-9-]+)\/"/g)].map((m) => m[1]);
+  const extra = new Map();
+  for (const m of h.matchAll(/<a class="rs[^"]*"[^>]*>/g)) {
+    const idm = m[0].match(/\/book\/([a-z0-9-]+)\//);
+    if (!idm) continue;
+    const keep = [...m[0].matchAll(/ (data-[a-z]+)="[^"]*"/g)]
+      .filter(([whole, k]) => !['data-t', 'data-b', 'data-img', 'data-read', 'data-book'].includes(k))
+      .map(([whole]) => whole).join('');
+    if (keep) extra.set(idm[1], keep);
+  }
+  const order = [...new Set([...(LATEST[key] || []), ...existing])].filter((id) => byId.has(id));
+  for (const id of byId.keys()) { if (order.length >= 12) break; if (!order.includes(id)) order.push(id); }
+  const items = order.slice(0, 12).map((id) => byId.get(id));
+  if (!items.length) return;
+
+  const title = (s) => (lang === 'ar' ? s.ar.title : s.en.title);
+  const blurb = (s) => {
+    const t = (lang === 'ar' ? s.ar.blurb : s.en.blurb) || '';
+    return t.length > 150 ? t.slice(0, 150).replace(/\s+\S*$/, '') + '…' : t;
+  };
+  const hero = items[0];
+  const heroTxt = `<div class="rhero-txt" id="rtxt"><div class="eyb">${lang === 'ar' ? 'رواية مميزة' : 'Featured novel'}</div>`
+    + `<h1>${esc(title(hero))}</h1><p>${esc(blurb(hero))}</p>`
+    + `<div class="rbtns"><a class="btn dk" href="${prefix}/read/${hero.id}/1/">${lang === 'ar' ? 'اقرأ' : 'Read'}</a>`
+    + `<a class="scrl" href="#mood" aria-label="${lang === 'ar' ? 'مرر للأسفل' : 'Scroll to explore'}"><span>&#8595;</span>${lang === 'ar' ? 'اكتشف المزيد' : 'Scroll to explore'}</a></div></div>`;
+  const heroImg = `<a class="rhero-img" href="${prefix}/book/${hero.id}/"><img src="${coverOf(hero)}" alt="${esc(title(hero))}" width="400" height="600"><span class="ped"></span></a>`;
+  const side = `<div class="rside" id="rside">` + items.map((s, i) =>
+    `<a class="rs${i === 0 ? ' on' : ''}" href="${prefix}/book/${s.id}/" data-t="${esc(title(s))}" data-b="${esc(blurb(s))}" data-img="${coverOf(s)}" data-read="${prefix}/read/${s.id}/1/"${extra.get(s.id) || ''} data-book="${prefix}/book/${s.id}/"><img src="${coverOf(s)}" alt="" width="44" height="44" decoding="async"><span>${esc(title(s))}</span></a>`).join('') + `</div>`;
+
+  const a = h.indexOf('<div class="rhero-txt" id="rtxt">');
+  const b = h.indexOf('<a class="rhero-img"', a);
+  const c = h.indexOf('<div class="rside"', b);
+  const d = h.indexOf('</div>', c);
+  if (a < 0 || b < 0 || c < 0 || d < 0) { console.warn('home markers not found in ' + file); return; }
+  h = h.slice(0, a) + heroTxt + ' ' + heroImg + ' ' + side + h.slice(d + 6);
+  fs.writeFileSync(f, h);
+  console.log(`home ${file}: hero ${hero.id}, ${items.length} items in the newest list`);
+}
+
+fillHome('index.html', 'en', EN, 'en');
+fillHome('ar/index.html', 'ar', AR, 'ar');
+
 // ---------- write ----------
 write('sitemap.xml', sitemap);
 write('assets/stories.json', JSON.stringify(stories));
