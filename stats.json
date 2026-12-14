@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-13T07:06:37+02:00",
+ "generated_at": "2026-12-14T17:28:16+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-14",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-15",
    "gc": 0,
@@ -256,7 +244,7 @@
   },
   {
    "date": "2026-12-05",
-   "gc": 17,
+   "gc": 0,
    "pv": 0,
    "uv": 0,
    "dl": 0,
@@ -268,7 +256,7 @@
   },
   {
    "date": "2026-12-06",
-   "gc": 4,
+   "gc": 0,
    "pv": 0,
    "uv": 0,
    "dl": 0,
@@ -280,7 +268,7 @@
   },
   {
    "date": "2026-12-07",
-   "gc": 41,
+   "gc": 0,
    "pv": 0,
    "uv": 0,
    "dl": 0,
@@ -292,7 +280,7 @@
   },
   {
    "date": "2026-12-08",
-   "gc": 56,
+   "gc": 2,
    "pv": 0,
    "uv": 0,
    "dl": 0,
@@ -304,7 +292,7 @@
   },
   {
    "date": "2026-12-09",
-   "gc": 38,
+   "gc": 3,
    "pv": 239,
    "uv": 79,
    "dl": 17,
@@ -316,7 +304,7 @@
   },
   {
    "date": "2026-12-10",
-   "gc": 59,
+   "gc": 1,
    "pv": 97,
    "uv": 88,
    "dl": 0,
@@ -328,7 +316,7 @@
   },
   {
    "date": "2026-12-11",
-   "gc": 27,
+   "gc": 6,
    "pv": 63,
    "uv": 38,
    "dl": 0,
@@ -340,9 +328,9 @@
   },
   {
    "date": "2026-12-12",
-   "gc": 0,
-   "pv": 25,
-   "uv": 20,
+   "gc": 3,
+   "pv": 26,
+   "uv": 21,
    "dl": 0,
    "su": 0,
    "si": 0,
@@ -352,9 +340,21 @@
   },
   {
    "date": "2026-12-13",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
+   "gc": 1,
+   "pv": 26,
+   "uv": 26,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-14",
+   "gc": 3,
+   "pv": 27,
+   "uv": 28,
    "dl": 0,
    "su": 0,
    "si": 0,
@@ -364,10 +364,10 @@
   }
  ],
  "today": {
-  "date": "2026-12-13",
-  "gc": 0,
-  "pv": 0,
-  "uv": 0,
+  "date": "2026-12-14",
+  "gc": 3,
+  "pv": 27,
+  "uv": 28,
   "dl": 0,
   "su": 0,
   "si": 0,
@@ -376,9 +376,9 @@
   "sh": 0
  },
  "last_7_days": {
-  "gc": 221,
-  "pv": 424,
-  "uv": 225,
+  "gc": 19,
+  "pv": 478,
+  "uv": 280,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -387,9 +387,9 @@
   "sh": 1
  },
  "last_30_days": {
-  "gc": 242,
-  "pv": 424,
-  "uv": 225,
+  "gc": 19,
+  "pv": 478,
+  "uv": 280,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -401,7 +401,12 @@
   {
    "path": "/",
    "title": "Novel Nest: Read Free English Web Novels Online",
-   "count": 15
+   "count": 19
+  },
+  {
+   "path": "/book/the-bakery-at-snowfall-lane",
+   "title": "The Bakery at Snowfall Lane by Hollis Reed: Read Free Online | Novel Nest",
+   "count": 9
   },
   {
    "path": "/ar/book/the-house-on-the-alexandria-corniche",
@@ -414,9 +419,14 @@
    "count": 8
   },
   {
-   "path": "/book/the-bakery-at-snowfall-lane",
-   "title": "The Bakery at Snowfall Lane by Hollis Reed: Read Free Online | Novel Nest",
-   "count": 7
+   "path": "/ar/book/the-last-clinic/?campaign=last-clinic",
+   "title": "العيادة الأخيرة في الوادي — إدوارد: اقرأ مجاناً | عش الروايات",
+   "count": 4
+  },
+  {
+   "path": "/book/the-mystery-guest/?campaign=mystery-guest",
+   "title": "The Mystery Guest by Edward: Read Free Online | Novel Nest",
+   "count": 4
   },
   {
    "path": "/book/the-bakery-at-snowfall-lane/?campaign=snowfall-lane",
@@ -432,16 +442,6 @@
    "path": "/ar/book/the-brides-carpet/?campaign=brides-carpet",
    "title": "سجادة العروس — إدوارد: اقرأ مجاناً | عش الروايات",
    "count": 4
-  },
-  {
-   "path": "/book/a-house-for-christmas/?campaign=house-for-christmas%3Fref%3Dyoutube&campaign=house-for-christmas",
-   "title": "A House for Christmas by Edward: Read Free Online | Novel Nest",
-   "count": 4
-  },
-  {
-   "path": "/book/seat-fourteen-on-the-midnight-express/?campaign=seat-fourteen",
-   "title": "Seat Fourteen on the Midnight Express by Edward: Read Free Online | Novel Nest",
-   "count": 3
   }
  ],
  "goatcounter_top_referrers_7d": [
