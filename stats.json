@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-14T17:33:57+02:00",
+ "generated_at": "2026-12-15T07:06:52+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-15",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-16",
    "gc": 0,
@@ -353,8 +341,20 @@
   {
    "date": "2026-12-14",
    "gc": 3,
-   "pv": 30,
-   "uv": 31,
+   "pv": 58,
+   "uv": 60,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-15",
+   "gc": 0,
+   "pv": 4,
+   "uv": 4,
    "dl": 0,
    "su": 0,
    "si": 0,
@@ -364,10 +364,10 @@
   }
  ],
  "today": {
-  "date": "2026-12-14",
-  "gc": 3,
-  "pv": 30,
-  "uv": 31,
+  "date": "2026-12-15",
+  "gc": 0,
+  "pv": 4,
+  "uv": 4,
   "dl": 0,
   "su": 0,
   "si": 0,
@@ -376,9 +376,9 @@
   "sh": 0
  },
  "last_7_days": {
-  "gc": 19,
-  "pv": 481,
-  "uv": 283,
+  "gc": 17,
+  "pv": 513,
+  "uv": 316,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -388,8 +388,8 @@
  },
  "last_30_days": {
   "gc": 19,
-  "pv": 481,
-  "uv": 283,
+  "pv": 513,
+  "uv": 316,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -409,14 +409,19 @@
    "count": 9
   },
   {
-   "path": "/ar/book/the-house-on-the-alexandria-corniche",
-   "title": "بيت على كورنيش الإسكندرية — إدوارد: اقرأ مجاناً | عش الروايات",
-   "count": 8
-  },
-  {
    "path": "/ar",
    "title": "عش الروايات: روايات عربية وإنجليزية مجانية على الإنترنت",
-   "count": 8
+   "count": 7
+  },
+  {
+   "path": "/book/the-keeper-of-blackrock-station/?campaign=blackrock",
+   "title": "The Keeper of Blackrock Station by Edward: Read Free Online | Novel Nest",
+   "count": 4
+  },
+  {
+   "path": "/ar/book/the-rosewater-inheritance/?campaign=rosewater-inheritance",
+   "title": "ميراث ماء الورد — إدوارد: اقرأ مجاناً | عش الروايات",
+   "count": 4
   },
   {
    "path": "/ar/book/the-last-clinic/?campaign=last-clinic",
@@ -436,11 +441,6 @@
   {
    "path": "/ar/book/the-attars-secret/?campaign=attars-secret",
    "title": "سر العطر — إدوارد: اقرأ مجاناً | عش الروايات",
-   "count": 4
-  },
-  {
-   "path": "/ar/book/the-brides-carpet/?campaign=brides-carpet",
-   "title": "سجادة العروس — إدوارد: اقرأ مجاناً | عش الروايات",
    "count": 4
   }
  ],
