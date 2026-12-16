@@ -43,17 +43,17 @@ def fit(text, path, start, maxw, min_size=44):
         size -= 4
     return ImageFont.truetype(path, min_size), min_size
 
-font, size = fit(TITLE, AR_BOLD, 96, W - 130)
+font, size = fit(TITLE, AR_BOLD, 92, W - 300)
 lines, cur = [], ''
 for word in TITLE.split():
     trial = (cur + ' ' + word).strip()
-    if d.textlength(trial, font=font, direction='rtl') <= W - 130:
+    if d.textlength(trial, font=font, direction='rtl') <= W - 300:
         cur = trial
     else:
         lines.append(cur); cur = word
 lines.append(cur)
 
-y = 150
+y = 190
 for ln in lines:
     tw = d.textlength(ln, font=font, direction='rtl')
     x = (W - tw) / 2
