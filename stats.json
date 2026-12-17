@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-16T07:10:41+02:00",
+ "generated_at": "2026-12-17T07:09:30+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-17",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-18",
    "gc": 0,
@@ -268,7 +256,7 @@
   },
   {
    "date": "2026-12-09",
-   "gc": 3,
+   "gc": 0,
    "pv": 239,
    "uv": 79,
    "dl": 17,
@@ -341,8 +329,8 @@
   {
    "date": "2026-12-15",
    "gc": 0,
-   "pv": 27,
-   "uv": 27,
+   "pv": 30,
+   "uv": 30,
    "dl": 0,
    "su": 0,
    "si": 0,
@@ -352,6 +340,18 @@
   },
   {
    "date": "2026-12-16",
+   "gc": 0,
+   "pv": 38,
+   "uv": 37,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-17",
    "gc": 0,
    "pv": 0,
    "uv": 0,
@@ -364,7 +364,7 @@
   }
  ],
  "today": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "gc": 0,
   "pv": 0,
   "uv": 0,
@@ -376,9 +376,9 @@
   "sh": 0
  },
  "last_7_days": {
-  "gc": 14,
-  "pv": 299,
-  "uv": 262,
+  "gc": 13,
+  "pv": 243,
+  "uv": 214,
   "dl": 0,
   "su": 0,
   "si": 0,
@@ -387,9 +387,9 @@
   "sh": 0
  },
  "last_30_days": {
-  "gc": 17,
-  "pv": 538,
-  "uv": 341,
+  "gc": 14,
+  "pv": 579,
+  "uv": 381,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -401,17 +401,32 @@
   {
    "path": "/",
    "title": "Novel Nest: Read Free English Web Novels Online",
-   "count": 17
+   "count": 14
   },
   {
    "path": "/book/the-bakery-at-snowfall-lane",
    "title": "The Bakery at Snowfall Lane by Hollis Reed: Read Free Online | Novel Nest",
-   "count": 8
+   "count": 6
   },
   {
    "path": "/ar",
    "title": "عش الروايات: روايات عربية وإنجليزية مجانية على الإنترنت",
    "count": 5
+  },
+  {
+   "path": "/book/beneath-the-glass-city/?campaign=glass-city",
+   "title": "Beneath the Glass City by Edward: Read Free Online | Novel Nest",
+   "count": 4
+  },
+  {
+   "path": "/ar/book/the-map-beneath-the-sand/?campaign=sand-map",
+   "title": "الخريطة تحت الرمال — إدوارد: اقرأ مجاناً | عش الروايات",
+   "count": 4
+  },
+  {
+   "path": "/ar/book/the-honey-on-the-roof/?campaign=honey-roof",
+   "title": "العسل فوق السطح — إدوارد: اقرأ مجاناً | عش الروايات",
+   "count": 4
   },
   {
    "path": "/book/the-night-frequency/?campaign=night-frequency",
@@ -431,16 +446,6 @@
   {
    "path": "/book/the-keeper-of-blackrock-station/?campaign=blackrock",
    "title": "The Keeper of Blackrock Station by Edward: Read Free Online | Novel Nest",
-   "count": 4
-  },
-  {
-   "path": "/ar/book/the-rosewater-inheritance/?campaign=rosewater-inheritance",
-   "title": "ميراث ماء الورد — إدوارد: اقرأ مجاناً | عش الروايات",
-   "count": 4
-  },
-  {
-   "path": "/ar/book/the-last-clinic/?campaign=last-clinic",
-   "title": "العيادة الأخيرة في الوادي — إدوارد: اقرأ مجاناً | عش الروايات",
    "count": 4
   }
  ],
