@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-18T07:11:12+02:00",
+ "generated_at": "2026-12-19T07:09:57+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-19",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-20",
    "gc": 0,
@@ -268,7 +256,7 @@
   },
   {
    "date": "2026-12-11",
-   "gc": 6,
+   "gc": 0,
    "pv": 63,
    "uv": 38,
    "dl": 0,
@@ -353,7 +341,19 @@
   {
    "date": "2026-12-18",
    "gc": 0,
-   "pv": 1,
+   "pv": 2,
+   "uv": 1,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-19",
+   "gc": 0,
+   "pv": 0,
    "uv": 0,
    "dl": 0,
    "su": 0,
@@ -364,9 +364,9 @@
   }
  ],
  "today": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "gc": 0,
-  "pv": 1,
+  "pv": 0,
   "uv": 0,
   "dl": 0,
   "su": 0,
@@ -376,9 +376,9 @@
   "sh": 0
  },
  "last_7_days": {
-  "gc": 7,
-  "pv": 221,
-  "uv": 215,
+  "gc": 4,
+  "pv": 196,
+  "uv": 195,
   "dl": 0,
   "su": 0,
   "si": 0,
@@ -387,9 +387,9 @@
   "sh": 0
  },
  "last_30_days": {
-  "gc": 13,
-  "pv": 620,
-  "uv": 420,
+  "gc": 7,
+  "pv": 621,
+  "uv": 421,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -401,21 +401,11 @@
   {
    "path": "/",
    "title": "Novel Nest: Read Free English Web Novels Online",
-   "count": 13
+   "count": 7
   },
   {
    "path": "/book/the-warden-of-ember-peak/?campaign=ember-peak",
    "title": "The Warden of Ember Peak by Edward: Read Free Online | Novel Nest",
-   "count": 5
-  },
-  {
-   "path": "/book/the-bakery-at-snowfall-lane",
-   "title": "The Bakery at Snowfall Lane by Hollis Reed: Read Free Online | Novel Nest",
-   "count": 5
-  },
-  {
-   "path": "/ar",
-   "title": "عش الروايات: روايات عربية وإنجليزية مجانية على الإنترنت",
    "count": 5
   },
   {
@@ -446,6 +436,16 @@
   {
    "path": "/book/the-night-frequency/?campaign=night-frequency",
    "title": "The Night Frequency by Edward: Read Free Online | Novel Nest",
+   "count": 4
+  },
+  {
+   "path": "/ar/book/the-cinnamon-route/?campaign=cinnamon-route",
+   "title": "طريق القرفة — إدوارد: اقرأ مجاناً | عش الروايات",
+   "count": 4
+  },
+  {
+   "path": "/book/ghosts-of-harrow-manor/?campaign=harrow-manor",
+   "title": "Ghosts of Harrow Manor by Edward: Read Free Online | Novel Nest",
    "count": 4
   }
  ],
