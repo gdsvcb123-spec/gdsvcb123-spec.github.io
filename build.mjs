@@ -10,7 +10,7 @@ const HEAD_EN = fs.readFileSync('templates/frag_head_en.txt', 'utf8');
 const FOOT_EN = fs.readFileSync('templates/frag_foot_en.txt', 'utf8');
 const HEAD_AR = fs.readFileSync('templates/frag_head_ar.txt', 'utf8');
 const FOOT_AR = fs.readFileSync('templates/frag_foot_ar.txt', 'utf8');
-const WEEKLY = new Set(['the-watch-that-stopped-in-1925', 'lantern-keepers-daughter', 'last-train-alder-creek', 'starlight-courier', 'heir-of-the-ember-crown', 'clockmakers-apprentice', 'saffron-road', 'the-corner-pharmacy', 'the-arabic-teacher', 'the-route-van']);
+const WEEKLY = new Set(['the-watch-that-stopped-in-1925', 'lantern-keepers-daughter', 'last-train-alder-creek', 'starlight-courier', 'heir-of-the-ember-crown', 'clockmakers-apprentice', 'saffron-road', 'the-island-that-was-not-on-the-map', 'the-dragon-oath-of-emberhollow', 'the-corner-pharmacy', 'the-arabic-teacher', 'the-route-van']);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const slug = (g) => String(g).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
