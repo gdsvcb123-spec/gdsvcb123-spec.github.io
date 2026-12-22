@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-21T07:15:02+02:00",
+ "generated_at": "2026-12-22T07:56:08+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-22",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-23",
    "gc": 0,
@@ -361,10 +349,22 @@
    "so": 0,
    "cr": 0,
    "sh": 0
+  },
+  {
+   "date": "2026-12-22",
+   "gc": 0,
+   "pv": 0,
+   "uv": 0,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
   }
  ],
  "today": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "gc": 0,
   "pv": 0,
   "uv": 0,
@@ -377,8 +377,8 @@
  },
  "last_7_days": {
   "gc": 5,
-  "pv": 110,
-  "uv": 107,
+  "pv": 80,
+  "uv": 77,
   "dl": 0,
   "su": 0,
   "si": 0,
@@ -444,9 +444,9 @@
    "count": 4
   },
   {
-   "path": "/book/the-keeper-of-blackrock-station/?campaign=blackrock",
-   "title": "The Keeper of Blackrock Station by Edward: Read Free Online | Novel Nest",
-   "count": 4
+   "path": "/book/the-fog-that-came-to-pellam-harbour/?campaign=the-fog-that-came-to-pellam-harbour",
+   "title": "The Fog That Came to Pellam Harbour by Edward: Read Free Online | Novel Nest",
+   "count": 3
   }
  ],
  "goatcounter_top_referrers_7d": [
