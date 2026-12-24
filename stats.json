@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-23T07:23:46+02:00",
+ "generated_at": "2026-12-24T08:01:40+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-24",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-25",
    "gc": 0,
@@ -353,6 +341,18 @@
   {
    "date": "2026-12-23",
    "gc": 0,
+   "pv": 1,
+   "uv": 1,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-24",
+   "gc": 0,
    "pv": 0,
    "uv": 0,
    "dl": 0,
@@ -364,7 +364,7 @@
   }
  ],
  "today": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "gc": 0,
   "pv": 0,
   "uv": 0,
@@ -376,9 +376,9 @@
   "sh": 0
  },
  "last_7_days": {
-  "gc": 5,
-  "pv": 42,
-  "uv": 41,
+  "gc": 0,
+  "pv": 5,
+  "uv": 4,
   "dl": 0,
   "su": 0,
   "si": 0,
@@ -388,8 +388,8 @@
  },
  "last_30_days": {
   "gc": 5,
-  "pv": 623,
-  "uv": 423,
+  "pv": 624,
+  "uv": 424,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -414,21 +414,6 @@
    "count": 4
   },
   {
-   "path": "/book/beneath-the-glass-city/?campaign=glass-city",
-   "title": "Beneath the Glass City by Edward: Read Free Online | Novel Nest",
-   "count": 4
-  },
-  {
-   "path": "/ar/book/the-map-beneath-the-sand/?campaign=sand-map",
-   "title": "الخريطة تحت الرمال — إدوارد: اقرأ مجاناً | عش الروايات",
-   "count": 4
-  },
-  {
-   "path": "/ar/book/the-honey-on-the-roof/?campaign=honey-roof",
-   "title": "العسل فوق السطح — إدوارد: اقرأ مجاناً | عش الروايات",
-   "count": 4
-  },
-  {
    "path": "/book/the-fog-that-came-to-pellam-harbour/?campaign=the-fog-that-came-to-pellam-harbour",
    "title": "The Fog That Came to Pellam Harbour by Edward: Read Free Online | Novel Nest",
    "count": 3
@@ -439,14 +424,29 @@
    "count": 3
   },
   {
-   "path": "/ar/book/the-scribe-of-cordoba/?campaign=the-scribe-of-cordoba",
-   "title": "ناسخة قرطبة — إدوارد: اقرأ مجاناً | عش الروايات",
-   "count": 3
+   "path": "/book/the-warden-of-ember-peak",
+   "title": "The Warden of Ember Peak by Edward: Read Free Online | Novel Nest",
+   "count": 2
   },
   {
-   "path": "/book/the-last-heir-of-harrowgate-hall/?campaign=the-last-heir-of-harrowgate-hall",
-   "title": "The Last Heir of Harrowgate Hall by Edward: Read Free Online | Novel Nest",
-   "count": 3
+   "path": "/?campaign=snowline",
+   "title": "Novel Nest: Read Free English Web Novels Online",
+   "count": 2
+  },
+  {
+   "path": "/?campaign=ember-peak",
+   "title": "Novel Nest: Read Free English Web Novels Online",
+   "count": 2
+  },
+  {
+   "path": "/ar/?campaign=thousandth-lantern",
+   "title": "عش الروايات: روايات عربية وإنجليزية مجانية على الإنترنت",
+   "count": 2
+  },
+  {
+   "path": "/book/the-tea-house-by-the-sea/?campaign=the-tea-house-by-the-sea",
+   "title": "The Tea House by the Sea by Edward: Read Free Online | Novel Nest",
+   "count": 1
   }
  ],
  "goatcounter_top_referrers_7d": [
