@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-24T08:01:40+02:00",
+ "generated_at": "2026-12-25T07:15:14+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-25",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-26",
    "gc": 0,
@@ -268,7 +256,7 @@
   },
   {
    "date": "2026-12-17",
-   "gc": 5,
+   "gc": 0,
    "pv": 38,
    "uv": 38,
    "dl": 0,
@@ -328,7 +316,7 @@
   },
   {
    "date": "2026-12-22",
-   "gc": 0,
+   "gc": 1,
    "pv": 2,
    "uv": 2,
    "dl": 0,
@@ -340,7 +328,7 @@
   },
   {
    "date": "2026-12-23",
-   "gc": 0,
+   "gc": 1,
    "pv": 1,
    "uv": 1,
    "dl": 0,
@@ -352,6 +340,18 @@
   },
   {
    "date": "2026-12-24",
+   "gc": 1,
+   "pv": 1,
+   "uv": 1,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-25",
    "gc": 0,
    "pv": 0,
    "uv": 0,
@@ -364,7 +364,7 @@
   }
  ],
  "today": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "gc": 0,
   "pv": 0,
   "uv": 0,
@@ -376,8 +376,8 @@
   "sh": 0
  },
  "last_7_days": {
-  "gc": 0,
-  "pv": 5,
+  "gc": 3,
+  "pv": 4,
   "uv": 4,
   "dl": 0,
   "su": 0,
@@ -387,9 +387,9 @@
   "sh": 0
  },
  "last_30_days": {
-  "gc": 5,
-  "pv": 624,
-  "uv": 424,
+  "gc": 3,
+  "pv": 625,
+  "uv": 425,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -399,53 +399,13 @@
  },
  "goatcounter_top_pages_7d": [
   {
-   "path": "/book/the-warden-of-ember-peak/?campaign=ember-peak",
-   "title": "The Warden of Ember Peak by Edward: Read Free Online | Novel Nest",
-   "count": 5
-  },
-  {
-   "path": "/book/above-the-snowline/?campaign=snowline",
-   "title": "Above the Snowline by Edward: Read Free Online | Novel Nest",
-   "count": 4
-  },
-  {
-   "path": "/ar/book/the-thousandth-lantern/?campaign=thousandth-lantern",
-   "title": "الفانوس الألف — إدوارد: اقرأ مجاناً | عش الروايات",
-   "count": 4
-  },
-  {
-   "path": "/book/the-fog-that-came-to-pellam-harbour/?campaign=the-fog-that-came-to-pellam-harbour",
-   "title": "The Fog That Came to Pellam Harbour by Edward: Read Free Online | Novel Nest",
-   "count": 3
-  },
-  {
-   "path": "/genre/horror/?campaign=site",
-   "title": "Horror Novels: Read Free Online | Novel Nest",
-   "count": 3
-  },
-  {
    "path": "/book/the-warden-of-ember-peak",
    "title": "The Warden of Ember Peak by Edward: Read Free Online | Novel Nest",
-   "count": 2
+   "count": 3
   },
   {
-   "path": "/?campaign=snowline",
-   "title": "Novel Nest: Read Free English Web Novels Online",
-   "count": 2
-  },
-  {
-   "path": "/?campaign=ember-peak",
-   "title": "Novel Nest: Read Free English Web Novels Online",
-   "count": 2
-  },
-  {
-   "path": "/ar/?campaign=thousandth-lantern",
-   "title": "عش الروايات: روايات عربية وإنجليزية مجانية على الإنترنت",
-   "count": 2
-  },
-  {
-   "path": "/book/the-tea-house-by-the-sea/?campaign=the-tea-house-by-the-sea",
-   "title": "The Tea House by the Sea by Edward: Read Free Online | Novel Nest",
+   "path": "/book/the-bakery-at-snowfall-lane",
+   "title": "The Bakery at Snowfall Lane by Hollis Reed: Read Free Online | Novel Nest",
    "count": 1
   }
  ],
