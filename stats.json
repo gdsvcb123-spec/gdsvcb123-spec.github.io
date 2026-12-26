@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-25T07:15:14+02:00",
+ "generated_at": "2026-12-26T07:56:15+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-26",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-27",
    "gc": 0,
@@ -352,6 +340,18 @@
   },
   {
    "date": "2026-12-25",
+   "gc": 1,
+   "pv": 1,
+   "uv": 1,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-26",
    "gc": 0,
    "pv": 0,
    "uv": 0,
@@ -364,7 +364,7 @@
   }
  ],
  "today": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "gc": 0,
   "pv": 0,
   "uv": 0,
@@ -376,9 +376,9 @@
   "sh": 0
  },
  "last_7_days": {
-  "gc": 3,
-  "pv": 4,
-  "uv": 4,
+  "gc": 4,
+  "pv": 5,
+  "uv": 5,
   "dl": 0,
   "su": 0,
   "si": 0,
@@ -387,9 +387,9 @@
   "sh": 0
  },
  "last_30_days": {
-  "gc": 3,
-  "pv": 625,
-  "uv": 425,
+  "gc": 4,
+  "pv": 626,
+  "uv": 426,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -401,12 +401,7 @@
   {
    "path": "/book/the-warden-of-ember-peak",
    "title": "The Warden of Ember Peak by Edward: Read Free Online | Novel Nest",
-   "count": 3
-  },
-  {
-   "path": "/book/the-bakery-at-snowfall-lane",
-   "title": "The Bakery at Snowfall Lane by Hollis Reed: Read Free Online | Novel Nest",
-   "count": 1
+   "count": 4
   }
  ],
  "goatcounter_top_referrers_7d": [
