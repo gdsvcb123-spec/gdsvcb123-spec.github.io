@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-27T07:24:02+02:00",
+ "generated_at": "2026-12-28T07:41:55+02:00",
  "timezone": "Africa/Cairo",
  "days": [
-  {
-   "date": "2026-11-28",
-   "gc": 0,
-   "pv": 0,
-   "uv": 0,
-   "dl": 0,
-   "su": 0,
-   "si": 0,
-   "so": 0,
-   "cr": 0,
-   "sh": 0
-  },
   {
    "date": "2026-11-29",
    "gc": 0,
@@ -352,6 +340,18 @@
   },
   {
    "date": "2026-12-27",
+   "gc": 1,
+   "pv": 1,
+   "uv": 1,
+   "dl": 0,
+   "su": 0,
+   "si": 0,
+   "so": 0,
+   "cr": 0,
+   "sh": 0
+  },
+  {
+   "date": "2026-12-28",
    "gc": 0,
    "pv": 0,
    "uv": 0,
@@ -364,7 +364,7 @@
   }
  ],
  "today": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "gc": 0,
   "pv": 0,
   "uv": 0,
@@ -376,9 +376,9 @@
   "sh": 0
  },
  "last_7_days": {
-  "gc": 4,
-  "pv": 6,
-  "uv": 6,
+  "gc": 5,
+  "pv": 7,
+  "uv": 7,
   "dl": 0,
   "su": 0,
   "si": 0,
@@ -387,9 +387,9 @@
   "sh": 0
  },
  "last_30_days": {
-  "gc": 4,
-  "pv": 627,
-  "uv": 427,
+  "gc": 5,
+  "pv": 628,
+  "uv": 428,
   "dl": 17,
   "su": 0,
   "si": 0,
@@ -401,7 +401,7 @@
   {
    "path": "/book/the-warden-of-ember-peak",
    "title": "The Warden of Ember Peak by Edward: Read Free Online | Novel Nest",
-   "count": 4
+   "count": 5
   }
  ],
  "goatcounter_top_referrers_7d": [
